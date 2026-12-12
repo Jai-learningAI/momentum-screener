@@ -1585,14 +1585,14 @@
 },
 "ECLERX": {
 "debtToEquity": 0.1753001715265866,
-"fetchedAt": "2026-12-04",
-"marketCap": 14910.0,
-"pe": 20.5,
+"fetchedAt": "2026-12-12",
+"marketCap": 14687.0,
+"pe": 20.2,
 "profitGrowth3y": 13.0,
 "roce": 34.4,
 "roe": 28.6,
 "salesGrowth3y": 16.0,
-"screenerPrice": 1585.0
+"screenerPrice": 1562.0
 },
 "EICHERMOT": {
 "debtToEquity": 0.01985274276242242,
@@ -2441,14 +2441,14 @@
 "screenerPrice": 76.3
 },
 "IDEA": {
-"fetchedAt": "2026-12-04",
-"marketCap": 129579.0,
+"fetchedAt": "2026-12-12",
+"marketCap": 127086.0,
 "pe": null,
 "profitGrowth3y": 6.0,
 "roce": -1.72,
 "roe": null,
 "salesGrowth3y": 2.0,
-"screenerPrice": 11.9
+"screenerPrice": 11.7
 },
 "IDFCFIRSTB": {
 "debtToEquity": 1.0961308012592668,
@@ -5289,25 +5289,25 @@
 },
 "VEDPOWER": {
 "debtToEquity": 0.8722911113686407,
-"fetchedAt": "2026-12-04",
-"marketCap": 13768.0,
-"pe": 52.2,
+"fetchedAt": "2026-12-12",
+"marketCap": 13374.0,
+"pe": 50.7,
 "profitGrowth3y": null,
 "roce": 7.03,
 "roe": 22.0,
 "salesGrowth3y": null,
-"screenerPrice": 35.2
+"screenerPrice": 34.2
 },
 "VIJAYA": {
 "debtToEquity": 0.4815515610217597,
-"fetchedAt": "2026-12-04",
-"marketCap": 16814.0,
-"pe": 82.6,
+"fetchedAt": "2026-12-12",
+"marketCap": 16601.0,
+"pe": 81.5,
 "profitGrowth3y": 26.0,
 "roce": 20.5,
 "roe": 18.9,
 "salesGrowth3y": 21.0,
-"screenerPrice": 1632.0
+"screenerPrice": 1612.0
 },
 "VISL": {
 "debtToEquity": 0.7980489474584973,
@@ -5322,36 +5322,36 @@
 },
 "VMM": {
 "debtToEquity": 0.26887031408308004,
-"fetchedAt": "2026-12-04",
-"marketCap": 41657.0,
-"pe": 46.4,
+"fetchedAt": "2026-12-12",
+"marketCap": 38898.0,
+"pe": 43.3,
 "profitGrowth3y": 39.0,
 "roce": 15.2,
 "roe": 12.2,
 "salesGrowth3y": 19.0,
-"screenerPrice": 88.8
+"screenerPrice": 83.0
 },
 "VOGL": {
 "debtToEquity": 0.1515415148714045,
-"fetchedAt": "2026-12-04",
-"marketCap": 11469.0,
-"pe": 20.2,
+"fetchedAt": "2026-12-12",
+"marketCap": 11313.0,
+"pe": 19.9,
 "profitGrowth3y": null,
 "roce": null,
 "roe": -1.22,
 "salesGrowth3y": null,
-"screenerPrice": 29.3
+"screenerPrice": 28.9
 },
 "VOLTAS": {
 "debtToEquity": 0.23158986516520966,
-"fetchedAt": "2026-12-04",
-"marketCap": 39658.0,
-"pe": 81.7,
+"fetchedAt": "2026-12-12",
+"marketCap": 40828.0,
+"pe": 84.1,
 "profitGrowth3y": 17.0,
 "roce": 9.04,
 "roe": 6.1,
 "salesGrowth3y": 14.0,
-"screenerPrice": 1194.0
+"screenerPrice": 1234.0
 },
 "VTL": {
 "debtToEquity": 0.16258029494254952,
@@ -5366,30 +5366,30 @@
 },
 "WAAREEENER": {
 "debtToEquity": 0.33039950062421974,
-"fetchedAt": "2026-12-04",
-"marketCap": 67070.0,
-"pe": 17.2,
+"fetchedAt": "2026-12-12",
+"marketCap": 68441.0,
+"pe": 17.5,
 "profitGrowth3y": 99.0,
 "roce": 38.4,
 "roe": 32.5,
 "salesGrowth3y": 58.0,
-"screenerPrice": 2326.0
+"screenerPrice": 2379.0
 },
 "WELCORP": {
 "debtToEquity": 0.10211764705882354,
-"fetchedAt": "2026-12-04",
-"marketCap": 61609.0,
-"pe": 26.0,
+"fetchedAt": "2026-12-12",
+"marketCap": 58103.0,
+"pe": 24.5,
 "profitGrowth3y": 119.0,
 "roce": 22.9,
 "roe": 19.4,
 "salesGrowth3y": 20.0,
-"screenerPrice": 2335.0
+"screenerPrice": 2203.0
 },
 "WELSPUNLIV": {
 "debtToEquity": 0.47473351756810106,
-"fetchedAt": "2026-12-04",
-"marketCap": 26822.0,
+"fetchedAt": "2026-12-12",
+"marketCap": 26784.0,
 "pe": 61.0,
 "profitGrowth3y": 4.0,
 "roce": 6.26,
@@ -5399,112 +5399,112 @@
 },
 "WHIRLPOOL": {
 "debtToEquity": 0.016335227272727272,
-"fetchedAt": "2026-12-04",
-"marketCap": 10265.0,
-"pe": 39.1,
+"fetchedAt": "2026-12-12",
+"marketCap": 10364.0,
+"pe": 39.5,
 "profitGrowth3y": 13.0,
 "roce": 10.7,
 "roe": 7.71,
 "salesGrowth3y": 6.0,
-"screenerPrice": 808.0
+"screenerPrice": 817.0
 },
 "WIPRO": {
 "debtToEquity": 0.2799680847021872,
-"fetchedAt": "2026-12-04",
-"marketCap": 193855.0,
-"pe": 14.7,
+"fetchedAt": "2026-12-12",
+"marketCap": 195886.0,
+"pe": 14.9,
 "profitGrowth3y": 5.0,
 "roce": 17.8,
 "roe": 15.5,
 "salesGrowth3y": 1.0,
-"screenerPrice": 195.0
+"screenerPrice": 198.0
 },
 "WOCKPHARMA": {
 "debtToEquity": 0.4338891043039938,
-"fetchedAt": "2026-12-04",
-"marketCap": 39054.0,
-"pe": 97.7,
+"fetchedAt": "2026-12-12",
+"marketCap": 37929.0,
+"pe": 94.9,
 "profitGrowth3y": 43.0,
 "roce": 7.55,
 "roe": 6.11,
 "salesGrowth3y": 8.0,
-"screenerPrice": 2403.0
+"screenerPrice": 2334.0
 },
 "YESBANK": {
 "debtToEquity": 1.4690948606973564,
-"fetchedAt": "2026-12-04",
-"marketCap": 55249.0,
-"pe": 13.2,
+"fetchedAt": "2026-12-12",
+"marketCap": 56695.0,
+"pe": 13.5,
 "profitGrowth3y": 69.0,
 "roce": 5.98,
 "roe": 7.1,
 "salesGrowth3y": 10.0,
-"screenerPrice": 17.6
+"screenerPrice": 18.1
 },
 "ZEEL": {
 "debtToEquity": 0.005239822652156389,
-"fetchedAt": "2026-12-04",
-"marketCap": 6632.0,
-"pe": 37.2,
+"fetchedAt": "2026-12-12",
+"marketCap": 6495.0,
+"pe": 36.4,
 "profitGrowth3y": 95.0,
 "roce": 2.72,
 "roe": 2.4,
 "salesGrowth3y": 0.0,
-"screenerPrice": 69.0
+"screenerPrice": 67.6
 },
 "ZENSARTECH": {
 "debtToEquity": 0.013144382830149928,
-"fetchedAt": "2026-12-04",
-"marketCap": 12727.0,
-"pe": 15.8,
+"fetchedAt": "2026-12-12",
+"marketCap": 13387.0,
+"pe": 16.7,
 "profitGrowth3y": 34.0,
 "roce": 22.8,
 "roe": 17.4,
 "salesGrowth3y": 5.0,
-"screenerPrice": 558.0
+"screenerPrice": 588.0
 },
 "ZENTEC": {
 "debtToEquity": 0.014587525150905433,
-"fetchedAt": "2026-12-04",
-"marketCap": 17468.0,
-"pe": 82.2,
+"fetchedAt": "2026-12-12",
+"marketCap": 18003.0,
+"pe": 84.7,
 "profitGrowth3y": 67.0,
 "roce": 16.2,
 "roe": 10.7,
 "salesGrowth3y": 46.0,
-"screenerPrice": 1934.0
+"screenerPrice": 1994.0
 },
 "ZFCVINDIA": {
 "debtToEquity": 0.013402061855670102,
-"fetchedAt": "2026-12-04",
-"marketCap": 23835.0,
-"pe": 45.4,
+"fetchedAt": "2026-12-12",
+"marketCap": 23530.0,
+"pe": 44.8,
 "profitGrowth3y": 17.0,
 "roce": 19.4,
 "roe": 14.6,
 "salesGrowth3y": 6.0,
-"screenerPrice": 2094.0
+"screenerPrice": 2068.0
 },
 "ZYDUSLIFE": {
 "debtToEquity": 0.5020490330002156,
-"fetchedAt": "2026-12-04",
-"marketCap": 118977.0,
-"pe": 26.3,
+"fetchedAt": "2026-12-12",
+"marketCap": 125177.0,
+"pe": 27.6,
 "profitGrowth3y": 32.0,
 "roce": 21.1,
 "roe": 21.2,
 "salesGrowth3y": 16.0,
-"screenerPrice": 1188.0
+"screenerPrice": 1255.0
 },
 "ZYDUSWELL": {
 "debtToEquity": 0.5360528097494922,
-"fetchedAt": "2026-12-04",
-"marketCap": 14513.0,
-"pe": 57.8,
+"fetchedAt": "2026-12-12",
+"marketCap": 13682.0,
+"pe": 54.5,
 "profitGrowth3y": -10.0,
 "roce": 4.91,
 "roe": 3.98,
 "salesGrowth3y": 21.0,
-"screenerPrice": 455.0
+"screenerPrice": 430.0
 }
 }
